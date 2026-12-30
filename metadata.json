@@ -1,0 +1,6 @@
+{
+  "name": "Taller Antea",
+  "description": "Laboratorio visual educativo para 4º de primaria (Nueva Escuela Mexicana): matemáticas avanzadas en SVG, geografía de México y retos diarios para iPad.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

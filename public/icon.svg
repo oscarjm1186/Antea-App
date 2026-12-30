@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="112" fill="#0284C7"/>
+  <rect x="36" y="36" width="440" height="440" rx="84" fill="#0369A1" fill-opacity="0.35"/>
+  <!-- Geometric Balance Beam -->
+  <rect x="242" y="130" width="28" height="226" rx="14" fill="#F8FAFC"/>
+  <rect x="168" y="340" width="176" height="32" rx="16" fill="#F8FAFC"/>
+  <rect x="112" y="168" width="288" height="24" rx="12" fill="#FBBF24"/>
+  <circle cx="256" cy="180" r="22" fill="#F8FAFC"/>
+  <!-- Left Mystery Box (Algebra) -->
+  <rect x="118" y="218" width="76" height="76" rx="16" fill="#10B981"/>
+  <rect x="136" y="236" width="40" height="40" rx="8" stroke="#F8FAFC" stroke-width="8"/>
+  <!-- Right Geometric Power Blocks -->
+  <rect x="322" y="246" width="36" height="36" rx="8" fill="#FDE68A"/>
+  <rect x="364" y="246" width="36" height="36" rx="8" fill="#FBBF24"/>
+  <rect x="322" y="204" width="36" height="36" rx="8" fill="#F8FAFC"/>
+  <rect x="364" y="204" width="36" height="36" rx="8" fill="#38BDF8"/>
+</svg>
